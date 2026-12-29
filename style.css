@@ -263,23 +263,54 @@ body {
         margin-top: -110px;
         margin-left: 125px;
     }
-    .perent {
-        width: 90%;
-        height: auto;
-        margin: 30px auto;
-        padding: 15px;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 20px;
-    }
+ .perent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+    height: 400px;
+    width: 57%;
+    background: #fff;
+    margin-top: 20px;
+    margin-left: 420px;
+    border-radius: 10px;
 
-    .child1,
-    .child {
-        width: 100%;
-        max-width: 300px;
-        height: 250px;
-    }
 }
+.child1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 250px;
+    border-top: 4px solid rgba(255, 0, 0, 0.39);
+    border-radius: 10px;
+    background:rgba(72, 255, 0, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.child{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 250px;
+    border-top: 4px solid rgba(72, 255, 0, 0.404);
+    border-radius: 10px;
+    background: rgba(255, 0, 0, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: 0.3s ease;
+
+}
+.perent .child1:hover, .child:hover {
+  
 
 /* Small Mobile */
 @media (max-width: 380px) {
