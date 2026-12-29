@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: white;
+    
+}
+.header{
+    position: relative;
+    align-items: center;
+    padding: 20px;
+    height: 80px;
+    width: 100%;
+    background: #fff;
+
+}
+.header img{
+    position: absolute;
+    height: 50px;
+    width: 200px;
+    cursor: pointer;
+    margin-left: 400px;
+}
+.header a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    flex-grow: 5;
+    margin-left: 35px;
+
+}
+.header  .nav1{
+    margin-left: 650px;
+}
+.header .btn{
+    height: 40px;
+    width: 150px;
+    padding: 10px;
+    background-color: #ff521d;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    cursor: pointer;
+    margin-left: 40px;
+}
+.banner{
+    position: absolute;
+    height: 700px;
+    width: 100%;
+    padding: 120px;
+    padding-left: 420px;
+    background: black;
+    color: #fff;
+    font-family:  "Metal Mania", system-ui ;
+}
+.banner p{
+    margin-top: 20px;
+    font-size: 20px;
+    text-align: start;   
+}
+
+.banner h1 {
+    text-wrap: wrap;
+    font-size: 40px;
+    margin-top: 20px;
+    
+}
+.banner h1 span{
+    color: #ff521d;
+}
+.banner .button1{
+    margin-top: 30px;
+    margin-right: 30px;
+    height: 50px;
+    width: 180px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    background: #ff521d;
+    color: white;
+    font-size: 15px;
+}
+.banner .button{
+    margin-top: 30px;
+    margin-right: 30px;
+    height: 50px;
+    width: 180px;
+    border-radius: 7px;
+    border: 2px solid #ff521d;
+    outline: none;
+    background: #fff;
+    color: #ff521d;
+    font-size: 15px;
+}
+.glass{
+    position: absolute;
+    height: 400px;
+    width: 600px;
+    margin-left: 600px;
+    margin-top: -400px;
+    border-radius: 7px;
+    background: linear-gradient( rgba(255, 255, 255, 0.16));
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: transform 0.18s ease, background 0.18s ease;
+    touch-action: manipulation;
+}
+.fa-solid{
+    
+    color: #ff521d;
+}
