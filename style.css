@@ -1,0 +1,466 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: white;
+    overflow-x: hidden;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    height: 68px;
+    width: 100%;
+    background: #fff;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 68px;
+    width: 1280px;
+    padding: 10px, 32px;
+}
+.nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 39px;
+    width: 850px;
+    gap: 30px;
+}
+
+.head img {
+    height: 50px;
+    width: 200px;
+    cursor: pointer;
+    object-fit: contain;
+}
+
+
+.nav a {
+    height: auto;
+    width: auto;
+    border: none;
+    text-decoration: none;
+    text-align: center;
+    color: black;
+    font-size: 20px;
+    transition: transform 0.1s ease;
+}
+.nav a::before{
+    border-bottom: 2px solid #E02234
+}
+.nav a:hover{
+    transform: translateY(-4px);
+}
+
+.head .btn {
+    height: 45px;
+    width: 136px;
+    padding: 10px;
+    background-color: #E02234;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.banner {
+    position: relative;
+    left: 0;
+    height: 616px;
+    width: 100%;
+    background: black;
+    color: #fff;
+    font-family: "Metal Mania", system-ui;
+}
+.ban{
+    position:absolute;
+    height: 616px;
+    width: 100%;
+}
+.imgcontent{
+    position: absolute;
+    padding-left: 313px;
+    padding-top: 60px;
+    
+}
+
+.imgcontent p {
+    margin-top: 20px;
+    font-size: 22px;
+    text-align: start;
+}
+
+.imgcontent h1 {
+    text-wrap: wrap;
+    font-size: 45px;
+    margin-top: 20px;
+}
+
+.imgcontent h1 span {
+    color: #E02234;
+}
+
+.imgcontent .button1 {
+    position: absolute;
+    margin-top: 30px;
+    margin-left: 200px;
+    height: 50px;
+    width: 180px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    background: #E02234;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.imgcontent .button {
+    position: absolute;
+    height: 50px;
+    width: 180px;
+    margin-top: 30px;
+    border-radius: 7px;
+    border: 2px solid #E02234;
+    outline: none;
+    background: #fff;
+    color: #E02234;
+    font-size: 15px;
+    cursor: pointer;
+}
+.glass {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    width: 635px;
+    margin-left: 650px;
+    margin-top: -350px;
+    border-radius: 7px;
+    padding: 5px;
+    background: rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: transform 0.18s ease, background 0.18s ease;
+    touch-action: manipulation;
+}
+
+.glass img {
+    height: 390px;
+    width: 620px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.banner i {
+    font-size: 20px;
+    color: #E02234;
+}
+
+.banner .fa-sharp {
+    position: absolute;
+    margin-top: -110px;
+    margin-left: 125px;
+}
+.perent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+    height: 400px;
+    width: 57%;
+    background: #fff;
+    margin-top: 20px;
+    margin-left: 420px;
+    border-radius: 10px;
+
+}
+.child1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 250px;
+    border-top: 4px solid rgba(255, 0, 0, 0.39);
+    border-radius: 10px;
+    background:rgba(72, 255, 0, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.child{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 250px;
+    border-top: 4px solid rgba(72, 255, 0, 0.404);
+    border-radius: 10px;
+    background: rgba(255, 0, 0, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: 0.3s ease;
+
+}
+.perent .child1:hover, .child:hover {
+    transform: translateY(-10px);
+}
+
+.footer {
+    position: relative;
+    left: 0;
+    height: 400px;
+    width: 100%;
+    background: black;
+    color: #fff;
+    font-family: "Metal Mania", system-ui;
+}
+.footerban{
+    position:absolute;
+    height: 400px;
+    width: 100%;
+}
+.footercontent{
+    position: absolute;
+    padding-left: 313px;
+    padding-top: 60px;
+    
+}
+.admin{
+    height: 40px;
+    width: 170px;
+    background: #E02234;
+    color: white;
+    font-size: 15px;
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    cursor: pointer;
+    
+   
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+
+    .head {
+        width: 100%;
+        padding: 10px 20px;
+        gap: 15px;
+    }
+
+    .head img {
+        width: 150px;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .nav a {
+        display: none;
+    }
+
+    .head .btn {
+        width: 110px;
+        font-size: 12px;
+    }
+
+    .imgcontent {
+        padding-left: 50px;
+    }
+
+    .imgcontent h1 {
+        font-size: 35px;
+    }
+
+    .imgcontent p {
+        font-size: 18px;
+    }
+
+    .glass {
+        width: 45%;
+        height: 300px;
+        margin-left: 52%;
+        margin-top: -300px;
+    }
+
+    .glass img {
+        width: 100%;
+        height: 290px;
+    }
+
+    .perent {
+        width: 90%;
+        margin: 20px auto;
+        gap: 20px;
+    }
+
+    .child1,
+    .child {
+        width: 220px;
+    }
+
+    .footercontent {
+        padding-left: 50px;
+    }
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .header {
+        height: auto;
+    }
+
+    .head {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 10px 15px;
+        gap: 15px;
+    }
+
+    .head img {
+        width: 130px;
+        height: 40px;
+    }
+
+    .nav {
+        display:none;
+    }
+
+    .nav a {
+        font-size: 14px;
+    }
+
+    .head .btn {
+        width: 105px;
+        height: 38px;
+        padding: 5px;
+        font-size: 12px;
+    }
+
+    .banner {
+        height: auto;
+        min-height: 500px;
+        padding: 30px 15px;
+    }
+
+    .ban {
+        height: 100%;
+    }
+
+    .imgcontent {
+        position: relative;
+        text-align: center;
+    }
+
+    .imgcontent h1 {
+        font-size: 30px;
+    }
+
+    .imgcontent p {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .imgcontent .button,
+    .imgcontent .button1 {
+        position: relative;
+        display: inline-block;
+        margin: 20px 5px 0;
+        width: 140px;
+        height: 45px;
+    }
+
+    .glass {
+        position: relative;
+        width: 100%;
+        height: 250px;
+        margin: 100px auto 0;
+    }
+
+    .glass img {
+        width: 100%;
+        height: 240px;
+    }
+
+    .perent {
+        width: 90%;
+        height: auto;
+        margin: 30px auto;
+        padding: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .child1,
+    .child {
+        width: 100%;
+        max-width: 300px;
+        height: 220px;
+    }
+
+    .footer {
+        height: 300px;
+    }
+
+    .footerban {
+        height: 100%;
+    }
+
+    .footercontent {
+        position: relative;
+        padding: 40px 20px;
+        text-align: center;
+    }
+}
+
+
+/* Small Mobile */
+@media (max-width: 380px) {
+
+    .imgcontent h1 {
+        font-size: 25px;
+    }
+
+    .imgcontent p {
+        font-size: 14px;
+    }
+
+    .imgcontent .button,
+    .imgcontent .button1 {
+        width: 125px;
+        font-size: 12px;
+    }
+
+    .glass {
+        height: 200px;
+    }
+
+    .glass img {
+        height: 190px;
+    }
+
+    .child1,
+    .child {
+        height: 190px;
+    }
+}
