@@ -86,7 +86,7 @@ body {
     width: 100%;
 }
 .imgcontent{
-    position: absolute;
+    position: absolut;
     padding-left: 313px;
     padding-top: 60px;
     
@@ -358,8 +358,9 @@ body {
 
     .banner {
         height: auto;
-        min-height: 500px;
-        padding: 30px 15px;
+        width: 100%;
+        min-height: 700px;
+        padding-bottom: 30px;
     }
 
     .ban {
@@ -369,6 +370,11 @@ body {
     .imgcontent {
         position: relative;
         text-align: center;
+        left: 0;
+        right: 0;
+        width: 100%;
+        padding: 20px 10px;
+        margin: 0;
     }
 
     .imgcontent h1 {
